@@ -1,0 +1,23 @@
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Keep the provided source files local; publish only the sanitized export and documented screenshot.
+/support-ticket-triage.json
+/workflow-screenshot.png
+
+# Local tooling and generated files
+node_modules/
+.n8n/
+.vscode/
+.idea/
+*.log
+coverage/
+dist/
+build/
+Thumbs.db
+.DS_Store
